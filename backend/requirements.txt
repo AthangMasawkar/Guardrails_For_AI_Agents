@@ -1,0 +1,61 @@
+# FastAPI and web framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+PyJWT>=2.8.0
+cryptography>=41.0.0
+
+# ML and NLP
+torch>=2.2.0
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+spacy>=3.7.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.1.0
+
+# Text processing
+nltk>=3.8.0
+textblob>=0.17.0
+regex>=2023.10.0
+
+# HTTP and API
+httpx>=0.25.0
+requests>=2.31.0
+
+# Validation and serialization
+pydantic>=2.5.0
+email-validator>=2.1.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+httpx>=0.25.0
+
+# Logging and monitoring
+structlog>=23.2.0
+
+# Development
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0
+
+# Optional: For production deployment
+gunicorn>=21.2.0
+psycopg2-binary>=2.9.0  # For PostgreSQL support
+
+# Additional dependencies for Windows compatibility
+psutil>=5.9.0

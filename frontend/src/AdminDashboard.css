@@ -1,0 +1,118 @@
+/* Admin Dashboard Styles */
+
+.admin-dashboard {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.admin-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem 0;
+}
+
+.admin-auth-page .card {
+  border: none;
+  border-radius: 15px;
+}
+
+.access-denied {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 2rem 0;
+}
+
+.admin-interface {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+/* Navbar customizations */
+.navbar-dark .navbar-brand {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Override some styles for the moderation component in admin context */
+.admin-content .container-fluid {
+  padding: 2rem;
+}
+
+.admin-content h1 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .admin-auth-page .card-body {
+    padding: 2rem 1rem !important;
+  }
+  
+  .access-denied .card-body {
+    padding: 2rem 1rem !important;
+  }
+  
+  .navbar .d-flex {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .admin-content .container-fluid {
+    padding: 1rem;
+  }
+}
+
+/* Loading states */
+.admin-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.admin-loading .spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Status indicators */
+.admin-status {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.admin-status .alert {
+  margin-bottom: 0.5rem;
+  border-radius: 25px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .admin-dashboard {
+    background-color: #1a1a1a;
+  }
+  
+  .admin-content {
+    background-color: #2d2d2d;
+  }
+  
+  .admin-content h1 {
+    color: #ffffff;
+  }
+}
